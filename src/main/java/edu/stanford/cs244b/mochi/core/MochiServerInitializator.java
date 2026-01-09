@@ -1,6 +1,6 @@
 package edu.stanford.cs244b.mochi.core;
 
-import javax.annotation.PostConstruct;
+import jakarta.annotation.PostConstruct;
 
 import org.springframework.stereotype.Component;
 
